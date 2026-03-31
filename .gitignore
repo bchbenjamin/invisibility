@@ -1,0 +1,45 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+
+# IDE
+.idea/
+*.swp
+*.swo
+*~
+
+# VS Code extension
+vscode-ext/node_modules/
+vscode-ext/out/
+vscode-ext/*.vsix
+
+# Testing
+.coverage
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local config
+.env
+*.local
+
+# Build artifacts
+*.so
+*.dll
