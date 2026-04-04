@@ -21,9 +21,9 @@ The tool will support multiple interfaces: CLI, IDE extensions, and CI/CD integr
 | Role | Member | Focus Areas | Workload |
 |------|--------|-------------|----------|
 | **Team Lead** | B C H Benjamin | Core detection engine (Python), Integration layer, Architecture | Moderate (internship accommodated) |
-| **Member A** | A | CLI interface, File I/O, Testing framework | Full |
-| **Member B** | B | IDE Extensions (VS Code), Documentation | Full |
-| **Member C** | C | CI/CD Integration, GitHub Actions, Reporting | Full |
+| **Neha Khan** | A | CLI interface, File I/O, Testing framework | Full |
+| **C Yogeetha** | B | IDE Extensions (VS Code), Documentation | Full |
+| **Hemanth M** | C | CI/CD Integration, GitHub Actions, Reporting | Full |
 
 ---
 
@@ -34,7 +34,7 @@ The tool will support multiple interfaces: CLI, IDE extensions, and CI/CD integr
 │                        User Interfaces                          │
 ├─────────────┬─────────────────────┬─────────────────────────────┤
 │    CLI      │   VS Code Extension │     CI/CD (GitHub Actions)  │
-│  (Member A) │      (Member B)     │          (Member C)         │
+│(Neha Khan)  │    (C Yogeetha)     │         (Hemanth M)         │
 └──────┬──────┴──────────┬──────────┴──────────────┬──────────────┘
        │                 │                         │
        └─────────────────┼─────────────────────────┘
@@ -88,7 +88,7 @@ class ScanResult:
 - `api/config.py` - Configuration management
 - `api/formatters.py` - Output formatters (JSON, SARIF, text)
 
-### 4.3 CLI Interface (Member A)
+### 4.3 CLI Interface (Neha Khan)
 **Language:** Python (argparse/click)
 
 **Files:**
@@ -96,7 +96,7 @@ class ScanResult:
 - `cli/commands.py` - Subcommands
 - `cli/output.py` - Terminal formatting
 
-### 4.4 VS Code Extension (Member B)
+### 4.4 VS Code Extension (C Yogeetha)
 **Language:** TypeScript
 
 **Files:**
@@ -104,7 +104,7 @@ class ScanResult:
 - `vscode-ext/src/diagnostics.ts` - Problem highlighting
 - `vscode-ext/src/commands.ts` - Extension commands
 
-### 4.5 CI/CD Integration (Member C)
+### 4.5 CI/CD Integration (Hemanth M)
 **Language:** YAML + Python wrapper
 
 **Files:**
@@ -118,7 +118,7 @@ class ScanResult:
 
 ### Phase 1: Foundation (Week 1-2)
 
-| Day | Benjamin (Team Lead) | Member A | Member B | Member C |
+| Day | Benjamin (Team Lead) | Neha Khan | C Yogeetha | Hemanth M |
 |-----|---------------------|----------|----------|----------|
 | 1-2 | Set up project structure, Python virtual env | Set up CLI scaffolding | Set up VS Code ext scaffolding | Set up GitHub Action template |
 | 3-4 | Implement `patterns.py` (Unicode patterns DB) | Design CLI argument structure | Design extension UI mockups | Define CI workflow YAML |
@@ -128,7 +128,7 @@ class ScanResult:
 
 ### Phase 2: Core Development (Week 3-4)
 
-| Day | Benjamin (Team Lead) | Member A | Member B | Member C |
+| Day | Benjamin (Team Lead) | Neha Khan | C Yogeetha | Hemanth M |
 |-----|---------------------|----------|----------|----------|
 | 8-10 | Expand detector: homoglyphs, zero-width | Implement scan command | Implement diagnostic provider | Implement SARIF reporter |
 | 11-12 | Implement `scanner.py` for file handling | Add output formatters (text/json) | Add inline decorations | Add PR comment integration |
@@ -138,7 +138,7 @@ class ScanResult:
 
 ### Phase 3: Integration & Polish (Week 5-6)
 
-| Day | Benjamin (Team Lead) | Member A | Member B | Member C |
+| Day | Benjamin (Team Lead) | Neha Khan | C Yogeetha | Hemanth M |
 |-----|---------------------|----------|----------|----------|
 | 15-17 | Performance optimization, batch processing | Add config file support | Add settings UI | Add caching, parallel scans |
 | 18-19 | Write integration tests | Write CLI tests | Write extension tests | Write CI tests |
@@ -148,7 +148,7 @@ class ScanResult:
 
 ### Phase 4: Testing & Release (Week 7-8)
 
-| Day | Benjamin (Team Lead) | Member A | Member B | Member C |
+| Day | Benjamin (Team Lead) | Neha Khan | C Yogeetha | Hemanth M |
 |-----|---------------------|----------|----------|----------|
 | 22-24 | Cross-platform testing coordination | Ubuntu/Windows CLI testing | Extension testing | Action testing on repos |
 | 25-26 | Final integration, version tagging | PyPI packaging prep | VS Marketplace prep | Action marketplace prep |
@@ -161,14 +161,14 @@ class ScanResult:
 ## 6. Task Dependencies
 
 ```
-                    ┌─────────────────┐
-                    │ Project Setup   │
-                    │   (All, Day 1)  │
-                    └────────┬────────┘
-                             │
-              ┌──────────────┼──────────────┐
-              │              │              │
-              ▼              ▼              ▼
+                  ┌─────────────────┐
+                  │ Project Setup   │
+                  │   (All, Day 1)  │
+                  └────────┬────────┘
+                           │
+            ┌──────────────┼──────────────┐
+            │              │              │
+            ▼              ▼              ▼
       ┌───────────┐  ┌───────────┐  ┌───────────┐
       │ CLI Setup │  │ VSC Setup │  │ CI Setup  │
       │(A, Day 2) │  │(B, Day 2) │  │(C, Day 2) │
@@ -226,7 +226,7 @@ class ScanResult:
 11. [ ] Integration testing with all frontends
 12. [ ] Documentation for API usage
 
-### Member A - CLI Interface
+### Neha Khan - CLI Interface
 
 **Week 1-2:**
 1. [ ] Set up CLI project structure
@@ -246,7 +246,7 @@ class ScanResult:
 11. [ ] Cross-platform testing (Windows + Ubuntu)
 12. [ ] PyPI packaging and documentation
 
-### Member B - VS Code Extension
+### C Yogeetha - VS Code Extension
 
 **Week 1-2:**
 1. [ ] Initialize VS Code extension (Yeoman generator)
@@ -266,7 +266,7 @@ class ScanResult:
 11. [ ] Write extension tests
 12. [ ] Prepare for VS Code Marketplace
 
-### Member C - CI/CD Integration
+### Hemanth M - CI/CD Integration
 
 **Week 1-2:**
 1. [ ] Create GitHub Action directory structure
@@ -294,7 +294,7 @@ class ScanResult:
 
 **All Platforms:**
 - Python 3.10+ 
-- Node.js 18+ (for VS Code extension development - Member B only)
+- Node.js 18+ (for VS Code extension development - C Yogeetha only)
 - Git
 - VS Code (recommended editor)
 
@@ -397,19 +397,19 @@ invisibility/
 │   ├── interface.py
 │   ├── config.py
 │   └── formatters.py
-├── cli/                     # CLI Interface (Member A)
+├── cli/                     # CLI Interface (Neha Khan)
 │   ├── __init__.py
 │   ├── main.py
 │   ├── commands.py
 │   └── output.py
-├── vscode-ext/              # VS Code Extension (Member B)
+├── vscode-ext/              # VS Code Extension (C Yogeetha)
 │   ├── src/
 │   │   ├── extension.ts
 │   │   ├── diagnostics.ts
 │   │   └── commands.ts
 │   ├── package.json
 │   └── tsconfig.json
-├── ci/                      # GitHub Action (Member C)
+├── ci/                      # GitHub Action (Hemanth M)
 │   ├── action.yml
 │   ├── Dockerfile
 │   ├── entrypoint.py
@@ -508,9 +508,9 @@ Create `.vscode/settings.json`:
 main
 ├── develop
 │   ├── feature/core-detector      (Benjamin)
-│   ├── feature/cli-interface      (Member A)
-│   ├── feature/vscode-extension   (Member B)
-│   └── feature/ci-integration     (Member C)
+│   ├── feature/cli-interface      (Neha Khan)
+│   ├── feature/vscode-extension   (C Yogeetha)
+│   └── feature/ci-integration     (Hemanth M)
 ```
 
 ---
@@ -581,9 +581,9 @@ cd vscode-ext && npm run compile
 
 ### Key Contacts
 - **Benjamin (Team Lead):** Core/API questions, architecture decisions
-- **Member A:** CLI questions, testing framework
-- **Member B:** VS Code extension, TypeScript
-- **Member C:** CI/CD, GitHub Actions, Docker
+- **Neha Khan:** CLI questions, testing framework
+- **C Yogeetha:** VS Code extension, TypeScript
+- **Hemanth M:** CI/CD, GitHub Actions, Docker
 
 ---
 

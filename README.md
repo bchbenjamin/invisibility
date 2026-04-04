@@ -69,6 +69,6 @@ mypy core/ api/ cli/
 ## Team
 
 - **B C H Benjamin** - Team Lead, Core Engine & Integration API
-- **Member A** - CLI Interface
-- **Member B** - VS Code Extension  
-- **Member C** - CI/CD Integration
+- **Neha Khan** - CLI Interface
+- **C Yogeetha** - VS Code Extension  
+- **Hemanth M** - CI/CD Integration
